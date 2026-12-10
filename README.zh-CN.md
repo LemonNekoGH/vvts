@@ -1,3 +1,6 @@
+> [!WARNING]
+> 本项目已归档，不再维护。试试 [vitesse](https://github.com/antfu-collective/vitesse)，或 [`npx shadcn-vue create`](https://www.shadcn-vue.com/docs/cli) 吧！
+
 # vvts
 
 一个基于 <ruby> Vite <rp>(</rp><rt>V</rt><rp>)</rp> </ruby>, <ruby> Vue 3 <rp>(</rp><rt>V</rt><rp>)</rp> </ruby>, and <ruby> TypeScript <rp>(</rp><rt>T</rt><rp>)</rp> </ruby>, <ruby> Shadcn/UI <rp>(</rp><rt>S</rt><rp>)</rp> </ruby> 的前端项目模板. 修改自 [vitesse](https://github.com/antfu-collective/vitesse).

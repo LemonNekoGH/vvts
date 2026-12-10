@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project has been archived and is no longer maintained. Try [vitesse](https://github.com/antfu-collective/vitesse) or [`npx shadcn-vue create`](https://www.shadcn-vue.com/docs/cli) instead!
+
 # vvts
 
 A simple frontend project template with <ruby> Vite <rp>(</rp><rt>V</rt><rp>)</rp> </ruby>, <ruby> Vue 3 <rp>(</rp><rt>V</rt><rp>)</rp> </ruby>, and <ruby> TypeScript <rp>(</rp><rt>T</rt><rp>)</rp> </ruby>, <ruby> Shadcn/UI <rp>(</rp><rt>S</rt><rp>)</rp> </ruby>. Modified from [vitesse](https://github.com/antfu-collective/vitesse).
